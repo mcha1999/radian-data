@@ -1,0 +1,5 @@
+gnomAD v3 genomes allele frequencies at ClinVar sites, used by Radian to show how common a change is in the population.
+
+- File: `gnomad-v3-grch38-clinvar-sites.tsv.gz` (38,400,545 bytes, sha256 `335f630b5a5e29b8b106d23ddf99925f28aa6ecdd23fa38d95e2dcebc32f6cc8`). Columns: contig, position, ref, alt, overall allele frequency, then the allele frequency for each gnomAD population, with the highest population named.
+- Made with `scripts/data/build_gnomad_sites.py` in the Radian repository from the GREEN-VARAN GRCh38 gnomAD v3 genomes allele-frequency file (Zenodo record 3957637, `GRCh38_gnomad.genomes.vcf.gz`, md5 `8cb59288f77d7d16943a4f765dd8274b`), keeping only records that match a ClinVar GRCh38 allele (ClinVar release 2026-09-13).
+- Source data: the Genome Aggregation Database (gnomAD), Broad Institute, https://gnomad.broadinstitute.org. Please cite gnomAD as asked at https://gnomad.broadinstitute.org/terms. The Zenodo extract is shared under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); this reduced file is shared under the same license. It holds summary frequencies only, no individual-level data.

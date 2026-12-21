@@ -7,5 +7,6 @@ Only files that may be shared freely are kept here, each in its own folder with 
 | Folder | What it is | License |
 | --- | --- | --- |
 | `chip-markers-dbsnp-b157-grch38/` | GRCh38 addresses for the markers on consumer DNA test kits, from NCBI dbSNP build 157 | Public domain (US government work) |
+| `gnomad-v3-grch38-clinvar-sites/` | gnomAD v3 genomes allele frequencies at ClinVar sites | CC BY 4.0 (gnomAD, via Zenodo record 3957637) |
 
 Nothing here is personal data, and nothing here is medical advice.
