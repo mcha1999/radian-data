@@ -1,0 +1,120 @@
+{
+  "source": "gnomAD v3.1.2 HGDP + 1000 Genomes release",
+  "source_files": [
+    "https://storage.googleapis.com/gcp-public-data--gnomad/release/3.1.2/vcf/genomes/gnomad.genomes.v3.1.2.hgdp_tgp.chrN.vcf.bgz"
+  ],
+  "build": "GRCh38",
+  "spots": 21640,
+  "spacing": 10000,
+  "stretches": 1068,
+  "groups": [
+    "AFR",
+    "AMR",
+    "CSA",
+    "EAS",
+    "EUR",
+    "MID",
+    "OCE"
+  ],
+  "fitted": [
+    "AFR",
+    "AMR",
+    "CSA",
+    "EAS",
+    "EUR",
+    "OCE"
+  ],
+  "people": {
+    "AFR": 610,
+    "AMR": 49,
+    "CSA": 656,
+    "EAS": 718,
+    "EUR": 648,
+    "MID": 115,
+    "OCE": 28
+  },
+  "populations": {
+    "AFR": [
+      "yri",
+      "gwd",
+      "esn",
+      "lwk",
+      "msl",
+      "yoruba",
+      "mandenka",
+      "biakapygmy",
+      "mbutipygmy",
+      "bantukenya",
+      "bantusafrica",
+      "san"
+    ],
+    "AMR": [
+      "maya",
+      "pima",
+      "karitiana",
+      "surui",
+      "colombian"
+    ],
+    "CSA": [
+      "itu",
+      "gih",
+      "beb",
+      "stu",
+      "pjl",
+      "burusho",
+      "pathan",
+      "balochi",
+      "brahui",
+      "sindhi",
+      "makrani",
+      "kalash"
+    ],
+    "EAS": [
+      "chb",
+      "chs",
+      "jpt",
+      "khv",
+      "cdx",
+      "han",
+      "japanese",
+      "dai",
+      "daur",
+      "she",
+      "xibo",
+      "hezhen",
+      "naxi",
+      "oroqen",
+      "miaozu",
+      "mongola",
+      "tu",
+      "tujia",
+      "yizu",
+      "lahu",
+      "cambodian",
+      "yakut"
+    ],
+    "EUR": [
+      "ceu",
+      "ibs",
+      "tsi",
+      "fin",
+      "gbr",
+      "french",
+      "sardinian",
+      "basque",
+      "russian",
+      "orcadian",
+      "italian",
+      "tuscan"
+    ],
+    "MID": [
+      "bedouin",
+      "palestinian",
+      "druze"
+    ],
+    "OCE": [
+      "papuan",
+      "melanesian"
+    ]
+  }
+}
